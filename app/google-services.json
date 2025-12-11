@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "2925129594",
+    "project_id": "fotografpaylasma-1587f",
+    "storage_bucket": "fotografpaylasma-1587f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:2925129594:android:94494e07d67150613030c3",
+        "android_client_info": {
+          "package_name": "com.example.fotografpaylasma"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDoWBw8QwzJmezt8gQec7X1PIPlN3MhBEU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
